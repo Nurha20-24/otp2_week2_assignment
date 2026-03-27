@@ -15,7 +15,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git branch: 'master', url: 'https://github.com/Nurha20-24/OTP2_week2_assignment.git'
+                git branch: 'master', url: 'https://github.com/Nurha20-24/otp2_week2_assignment.git'
             }
         }
 
