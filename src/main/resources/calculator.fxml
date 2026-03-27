@@ -35,4 +35,5 @@
 
     <!-- Result display -->
     <Label fx:id="lblResult"/>
+    <Label text="Nur Hana" style="-fx-font-style: italic;"/>
 </VBox>
